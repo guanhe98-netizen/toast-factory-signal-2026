@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6a51a" />
+    <title>好吃雷达透明工厂 | 豪士藜麦吐司</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="screen intro is-active" data-screen="intro">
+        <div class="grain"></div>
+        <div class="hero-card">
+          <p class="eyebrow">豪士透明工厂互动广告</p>
+          <h1>好吃雷达<br />透明工厂</h1>
+          <p class="lead">扫描你的早餐信号，解锁一片藜麦吐司从原料到入口的好吃路线。</p>
+          <button class="primary-btn" data-next="scan">开启好吃雷达</button>
+        </div>
+        <div class="radar-wrap" aria-hidden="true">
+          <div class="radar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <b>豪士<br />好吃</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen scan" data-screen="scan">
+        <div class="topbar">
+          <button class="ghost-btn" data-prev="intro">返回</button>
+          <span>01 / 04</span>
+        </div>
+        <h2>你的好吃雷达响了</h2>
+        <p class="hint">长按扫描，把雷达停在最香的信号上。</p>
+        <div class="scanner" role="button" tabindex="0" data-hold-target>
+          <div class="scanner-grid"></div>
+          <div class="scanner-line"></div>
+          <div class="toast-pack">
+            <div class="toast-slice slice-a"></div>
+            <div class="toast-slice slice-b"></div>
+          </div>
+          <p class="scan-status">按住 2 秒扫描透明工厂</p>
+        </div>
+        <button class="primary-btn next-step is-disabled" data-next="factory" disabled>进入透明工厂</button>
+      </section>
+
+      <section class="screen factory" data-screen="factory">
+        <div class="topbar">
+          <button class="ghost-btn" data-prev="scan">返回</button>
+          <span>02 / 04</span>
+        </div>
+        <h2>透明工厂三道好吃关</h2>
+        <p class="hint">点亮流水线，让好吃从“看见”开始。</p>
+        <div class="factory-line">
+          <button class="station" data-station="source">
+            <span class="station-icon">01</span>
+            <strong>甄选原料</strong>
+            <em>全球精选原料</em>
+          </button>
+          <button class="station" data-station="craft">
+            <span class="station-icon">02</span>
+            <strong>透明工艺</strong>
+            <em>干净、敞亮、现代化</em>
+          </button>
+          <button class="station" data-station="bite">
+            <span class="station-icon">03</span>
+            <strong>一口拿捏</strong>
+            <em>松软又有嚼劲</em>
+          </button>
+        </div>
+        <article class="station-card" id="stationCard">
+          <p>点击任意工位，查看豪士藜麦吐司的好吃证据。</p>
+        </article>
+        <button class="primary-btn next-step is-disabled" data-next="mix" disabled>合成我的好吃公式</button>
+      </section>
+
+      <section class="screen mix" data-screen="mix">
+        <div class="topbar">
+          <button class="ghost-btn" data-prev="factory">返回</button>
+          <span>03 / 04</span>
+        </div>
+        <h2>拖动，调出你的早餐人格</h2>
+        <p class="hint">选择今天最需要的好吃 buff。</p>
+        <div class="choice-grid">
+          <button class="choice" data-choice="rush">
+            <b>早八赶路型</b>
+            <span>没有吐司边，边走边吃也轻松</span>
+          </button>
+          <button class="choice" data-choice="focus">
+            <b>学习续航型</b>
+            <span>高蛋白、低热量，下午也稳住</span>
+          </button>
+          <button class="choice" data-choice="comfort">
+            <b>松软治愈型</b>
+            <span>撕开一片，松软又有嚼劲</span>
+          </button>
+        </div>
+        <button class="primary-btn next-step is-disabled" data-next="report" disabled>生成好吃雷达报告</button>
+      </section>
+
+      <section class="screen report" data-screen="report">
+        <div class="confetti" aria-hidden="true"></div>
+        <p class="eyebrow">你的透明工厂报告</p>
+        <h2 id="reportTitle">豪士豪士，好吃好吃</h2>
+        <div class="report-card">
+          <p class="report-type" id="reportType">早餐信号已点亮</p>
+          <p id="reportText">你的好吃雷达发现：真材实料、透明工厂、松软口感正在排队抵达。</p>
+          <div class="slogan">
+            <span>豪士豪士</span>
+            <span>好吃好吃</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="primary-btn" data-restart>再测一次</button>
+          <button class="ghost-btn" data-copy>复制报告文案</button>
+        </div>
+        <p class="footnote">作品为大广赛命题互动广告创作，不含购买跳转。</p>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
