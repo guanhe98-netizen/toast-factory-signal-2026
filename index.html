@@ -14,7 +14,7 @@
         <div class="hero-card">
           <p class="eyebrow">豪士透明工厂互动广告</p>
           <h1>好吃雷达<br />透明工厂</h1>
-          <p class="lead">扫描你的早餐信号，解锁一片藜麦吐司从原料到入口的好吃路线。</p>
+          <p class="lead">扫描你的早餐信号，解锁一片藜麦吐司从原料、工艺到入口的好吃证据。</p>
           <button class="primary-btn" data-next="scan">开启好吃雷达</button>
         </div>
         <div class="radar-wrap" aria-hidden="true">
@@ -30,7 +30,7 @@
       <section class="screen scan" data-screen="scan">
         <div class="topbar">
           <button class="ghost-btn" data-prev="intro">返回</button>
-          <span>01 / 04</span>
+          <span>01 / 06</span>
         </div>
         <h2>你的好吃雷达响了</h2>
         <p class="hint">长按扫描，把雷达停在最香的信号上。</p>
@@ -49,15 +49,15 @@
       <section class="screen factory" data-screen="factory">
         <div class="topbar">
           <button class="ghost-btn" data-prev="scan">返回</button>
-          <span>02 / 04</span>
+          <span>02 / 06</span>
         </div>
-        <h2>透明工厂三道好吃关</h2>
-        <p class="hint">点亮流水线，让好吃从“看见”开始。</p>
-        <div class="factory-line">
+        <h2>点亮三道好吃工位</h2>
+        <p class="hint">好吃不是玄学，是从看得见的认真开始。</p>
+        <div class="factory-track">
           <button class="station" data-station="source">
             <span class="station-icon">01</span>
             <strong>甄选原料</strong>
-            <em>全球精选原料</em>
+            <em>全球精选，把基础打扎实</em>
           </button>
           <button class="station" data-station="craft">
             <span class="station-icon">02</span>
@@ -67,37 +67,82 @@
           <button class="station" data-station="bite">
             <span class="station-icon">03</span>
             <strong>一口拿捏</strong>
-            <em>松软又有嚼劲</em>
+            <em>无吐司边，松软有嚼劲</em>
           </button>
         </div>
         <article class="station-card" id="stationCard">
           <p>点击任意工位，查看豪士藜麦吐司的好吃证据。</p>
         </article>
-        <button class="primary-btn next-step is-disabled" data-next="mix" disabled>合成我的好吃公式</button>
+        <button class="primary-btn next-step is-disabled" data-next="lab" disabled>进入早餐实验室</button>
+      </section>
+
+      <section class="screen lab" data-screen="lab">
+        <div class="topbar">
+          <button class="ghost-btn" data-prev="factory">返回</button>
+          <span>03 / 06</span>
+        </div>
+        <h2>调出你的早餐配方</h2>
+        <p class="hint">滑动三枚旋钮，看看今天的好吃指数够不够响。</p>
+        <div class="meter-card">
+          <label>
+            <span>安心感</span>
+            <input type="range" min="0" max="100" value="68" data-meter="trust" />
+          </label>
+          <label>
+            <span>轻负担</span>
+            <input type="range" min="0" max="100" value="56" data-meter="light" />
+          </label>
+          <label>
+            <span>满足感</span>
+            <input type="range" min="0" max="100" value="76" data-meter="taste" />
+          </label>
+          <div class="score">
+            <small>好吃雷达指数</small>
+            <strong id="radarScore">82</strong>
+          </div>
+        </div>
+        <button class="primary-btn" data-next="mix">选择早餐人格</button>
       </section>
 
       <section class="screen mix" data-screen="mix">
         <div class="topbar">
-          <button class="ghost-btn" data-prev="factory">返回</button>
-          <span>03 / 04</span>
+          <button class="ghost-btn" data-prev="lab">返回</button>
+          <span>04 / 06</span>
         </div>
-        <h2>拖动，调出你的早餐人格</h2>
-        <p class="hint">选择今天最需要的好吃 buff。</p>
+        <h2>选择今天的早餐人格</h2>
+        <p class="hint">把产品卖点翻译成你的生活场景。</p>
         <div class="choice-grid">
           <button class="choice" data-choice="rush">
             <b>早八赶路型</b>
-            <span>没有吐司边，边走边吃也轻松</span>
+            <span>没有吐司边，边走边吃也轻松。</span>
           </button>
           <button class="choice" data-choice="focus">
             <b>学习续航型</b>
-            <span>高蛋白、低热量，下午也稳住</span>
+            <span>高蛋白、低热量，下午也稳住。</span>
           </button>
           <button class="choice" data-choice="comfort">
             <b>松软治愈型</b>
-            <span>撕开一片，松软又有嚼劲</span>
+            <span>撕开一片，松软又有嚼劲。</span>
           </button>
         </div>
-        <button class="primary-btn next-step is-disabled" data-next="report" disabled>生成好吃雷达报告</button>
+        <button class="primary-btn next-step is-disabled" data-next="slogan" disabled>生成口号声波</button>
+      </section>
+
+      <section class="screen slogan-page" data-screen="slogan">
+        <div class="topbar">
+          <button class="ghost-btn" data-prev="mix">返回</button>
+          <span>05 / 06</span>
+        </div>
+        <h2>让“好吃好吃”响起来</h2>
+        <p class="hint">点击节拍，把品牌口号变成可以记住的声音。</p>
+        <button class="beat-pad" data-beat>
+          <span>豪士豪士</span>
+          <strong>好吃好吃</strong>
+        </button>
+        <div class="wave" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <button class="primary-btn" data-next="report">生成好吃雷达报告</button>
       </section>
 
       <section class="screen report" data-screen="report">
@@ -116,7 +161,7 @@
           <button class="primary-btn" data-restart>再测一次</button>
           <button class="ghost-btn" data-copy>复制报告文案</button>
         </div>
-        <p class="footnote">作品为大广赛命题互动广告创作，不含购买跳转。</p>
+        <p class="footnote">本作品为大广赛命题互动广告创作，不含购买跳转。</p>
       </section>
     </main>
     <script src="./script.js"></script>
